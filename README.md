@@ -14,7 +14,7 @@ writing toward a sense of place and time
 
 [**Superheroes by Daft Punk**](https://www.major7mag.com/post/superheroes-daft-punk-by-aleithia-stephens) // *Major 7th Magazine* (2026)
 
-[**Postscript**]([https://paintedpebblelit.com/a-stephens-postscript/](https://web.archive.org/web/20260716201749/https://paintedpebblelit.com/a-stephens-postscript/)) // *Painted Pebble Lit Mag* (2026)
+[**Postscript**](https://paintedpebblelit.com/a-stephens-postscript/) // *Painted Pebble Lit Mag* (2026)
 
 **Lex Orandi, Lex Credendi** // in Robert Hendrickson's book, [*Yearning: Authentic Transformation, Young Adults, and the Church*](https://bookshop.org/p/books/yearning-authentic-transformation-young-adults-and-the-church-robert-hendrickson/d9e338ed2550db28?ean=9780819228680&next=t) (2013)
 
