@@ -8,7 +8,7 @@ writing toward a sense of place and time
 
 ## Writing: Essays and Flash Nonfiction
 
-**Night Train** // *Glint Literary Journal* (forthcoming); first published in *Zest Literary Magazine* (2014)
+[**Night Train**](https://glintjournal.wordpress.com/glint-17-aleithia-stephens-creative-nonfiction/) // *Glint Literary Journal* (2026); first published in *Zest Literary Magazine* (2014)
 
 [**Tell**](https://bulbregion.com/Tell-by-Aleithia-Stephens) // *The Bulb Region* (2026)
 
